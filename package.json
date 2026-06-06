@@ -1,0 +1,31 @@
+{
+  "name": "supermemory-wrap",
+  "version": "1.0.0",
+  "description": "AI时代记忆引擎封装 - 快速可扩展的记忆API / Memory engine and app that is extremely fast, scalable. The Memory API for the AI era",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "demo": "npx ts-node demo.ts",
+    "lint": "eslint src --ext .ts"
+  },
+  "keywords": [
+    "ai",
+    "memory",
+    "context",
+    "rag",
+    "supermemory",
+    "llm",
+    "agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "supermemory": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
